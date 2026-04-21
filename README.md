@@ -97,7 +97,7 @@ Asimismo, el comportamiento temporal sugiere la existencia de patrones que puede
 ## 📁 Estructura del proyecto
 
 ```
-proyecto_superstore/
+analisis-superstore/
 │
 ├── data/
 │   └── superstore.csv
